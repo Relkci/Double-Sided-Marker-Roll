@@ -9,6 +9,9 @@ A modular, articulated roll-up holder for double-ended acrylic paint markers. De
 
 **Background**: I have a bunch of double-sided acrylic paint markers that I wanted to store in a way that keeps them horizontal to prevent them being dried out. I also wanted a solution that could be mounted on a wall or rolled up for portable storage.
 
+| ![Marker Holder Roll Lock Animation](images/Marker_Holder_Roll_Lock_Animation.gif) |
+| ---------------------- |
+
 ## Features
 
 - **Customizable Length:** Add or remove links to fit your marker collection.
@@ -27,6 +30,25 @@ A modular, articulated roll-up holder for double-ended acrylic paint markers. De
 - **5-Optional-Wall-Mount:** Wall mount bracket for display.
 - **6-Optional-Closure-Kit:** Roll closure adapters and optional buckle; includes OpenSCAD source.
 - **images:** Animations and images showing assembly, locking, and wall mounting.
+
+## Components: 
+
+### End link
+![Endlink](images/endlink.png)
+
+### Inner Link
+![Innerlink](images/innerlink.png)
+
+### Pins 
+![Pins](images/pins.png)
+
+### Optional Wall Mount
+![Wallmount](images/wallmount.png)
+
+## Optional Strap Closure
+| ![Strap1](images/strap1.png) | ![Strap2](images/strap2.png) | ![Strap3](images/strap3.png) |
+|---------------------- | ---------------------- | ---------------------- |
+
 
 ## Print Instructions (Quick Steps)
 
